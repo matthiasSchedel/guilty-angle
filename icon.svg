@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<g class="body" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M0 0H1024V1024H0Z" fill="#17152A"/>
+  <path d="M-143 621 L111 44 Q477 -6 895 109 L1160 703 Q430 752 -143 621Z" fill="#FFE34D" stroke="#17152A" stroke-width="30"/>
+  <path d="M-60 606 Q166 520 1100 676 L1067 790 L-60 705Z" fill="#17152A"/>
+</g>
+<g class="eyes" transform="translate(500 566) rotate(7) scale(1.78)" stroke-linejoin="round" stroke-linecap="round">
+  <g class="open">
+    <g class="eye">
+      <path d="M-83 -105 C-27 -110 9 -67 10 -4 C12 61 -21 113 -74 116 C-125 119 -164 73 -162 8 C-161 -53 -136 -100 -83 -105Z" fill="#FFF3D5" stroke="#17152A" stroke-width="27"/>
+      <g class="pupil">
+        <path d="M-97 -45 c23 -2 32 25 31 54 c-1 35 -13 54 -32 54 c-22 -1 -32 -28 -30 -59 c2 -30 11 -48 31 -49Z" fill="#17152A"/>
+      </g>
+      <g class="lid">
+        <path d="M-160 -20 Q-147 -108 -76 -106 Q-16 -104 5 -34Z" fill="#17152A"/>
+      </g>
+    </g>
+    <g class="eye">
+      <path d="M83 -114 C138 -112 164 -68 162 -9 C160 53 130 96 81 96 C33 96 1 54 2 -7 C3 -69 32 -116 83 -114Z" fill="#FFF3D5" stroke="#17152A" stroke-width="27"/>
+      <g class="pupil">
+        <path d="M61 -55 c21 0 29 24 28 51 c-1 33 -12 48 -29 48 c-21 0 -29 -26 -28 -52 c2 -29 12 -46 29 -47Z" fill="#17152A"/>
+      </g>
+      <g class="lid">
+        <path d="M68 -113 Q91 -119 112 -108Z" fill="#17152A"/>
+      </g>
+    </g>
+  </g>
+</g>
+<g class="shut" display="none" transform="translate(500 566) rotate(7) scale(1.78)" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M-143 16 Q-90 79 -16 20 M22 11 Q88 61 143 1" stroke="#17152A" stroke-width="56" fill="none"/>
+  <path d="M-143 16 Q-90 79 -16 20 M22 11 Q88 61 143 1" stroke="#FFF3D5" stroke-width="22" fill="none"/>
+</g>
+</svg>
